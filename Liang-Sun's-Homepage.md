@@ -1,4 +1,4 @@
-Welcome to the Liang Sun's Data Nest!
+*Welcome to the Liang Sun's Data Nest!*
 
 This homepage is created to present Liang Sun's work on data analysis and visualization.
 
